@@ -3,7 +3,7 @@
 #' @name grids
 #' @docType data
 #' @keywords data
-#' @description There are now 216 grids available in this package and more online. To view a full list of available grids, see [here](https://raw.githubusercontent.com/hafen/grid-designer/master/grid_list.json). To create and submit your own grid, see [here](https://hafen.github.io/grid-designer/). To see several examples of grids being used to visualize data, see \code{\link{facet_geo}}.
+#' @description There are now 286 grids available in this package and more online. To view a full list of available grids, see [here](https://raw.githubusercontent.com/hafen/grid-designer/master/grid_list.json). To create and submit your own grid, see [here](https://hafen.github.io/grid-designer/). To see several examples of grids being used to visualize data, see \code{\link{facet_geo}}.
 #' @rdname grids
 #' @md
 NULL
@@ -34,7 +34,7 @@ NULL
 
 #' @name aus_grid1
 #' @description
-#' * **aus_grid1:** Grid layout for the Australian States and Territories.. Thanks to jonocarroll.
+#' * **aus_grid1:** Grid layout for the Australian States and Territories. Thanks to jonocarroll.
 #' @usage aus_grid1
 #' @rdname grids
 #' @md
@@ -50,7 +50,7 @@ NULL
 
 #' @name gb_london_boroughs_grid
 #' @description
-#' * **gb_london_boroughs_grid:** Grid layout for the boroughs of London. Note that the column \code{code_ons} contains the codes used by UK Office for National Statistics.. Thanks to eldenvo.
+#' * **gb_london_boroughs_grid:** Grid layout for the boroughs of London. Note that the column \code{code_ons} contains the codes used by UK Office for National Statistics. Thanks to eldenvo.
 #' @usage gb_london_boroughs_grid
 #' @rdname grids
 #' @md
@@ -58,7 +58,7 @@ NULL
 
 #' @name nhs_scot_grid
 #' @description
-#' * **nhs_scot_grid:** Grid layout for a grid of NHS Scotland Health Boards. Note that the column \code{code} contains the codes used by UK Office for National Statistics.. Thanks to jsphdms.
+#' * **nhs_scot_grid:** Grid layout for a grid of NHS Scotland Health Boards. Note that the column \code{code} contains the codes used by UK Office for National Statistics. Thanks to jsphdms.
 #' @usage nhs_scot_grid
 #' @rdname grids
 #' @md
@@ -66,7 +66,7 @@ NULL
 
 #' @name india_grid1
 #' @description
-#' * **india_grid1:** Grid layout for India states (not including union territories).. Thanks to meysubb.
+#' * **india_grid1:** Grid layout for India states (not including union territories). Thanks to meysubb.
 #' @usage india_grid1
 #' @rdname grids
 #' @md
@@ -74,7 +74,7 @@ NULL
 
 #' @name india_grid2
 #' @description
-#' * **india_grid2:** Grid layout for India states (not including union territories)..
+#' * **india_grid2:** Grid layout for India states (not including union territories).
 #' @usage india_grid2
 #' @rdname grids
 #' @md
@@ -82,7 +82,7 @@ NULL
 
 #' @name argentina_grid1
 #' @description
-#' * **argentina_grid1:** Grid for the 23 provinces of Argentina. It includes the Malvinas/Falkland Islands and the Antarctic Territories (these are disputed, but they are included since many researchers might use data from these locations).. Thanks to eliocamp.
+#' * **argentina_grid1:** Grid for the 23 provinces of Argentina. It includes the Malvinas/Falkland Islands and the Antarctic Territories (these are disputed, but they are included since many researchers might use data from these locations). Thanks to eliocamp.
 #' @usage argentina_grid1
 #' @rdname grids
 #' @md
@@ -90,7 +90,7 @@ NULL
 
 #' @name br_states_grid1
 #' @description
-#' * **br_states_grid1:** Grid for the 27 states of Brazil.. Thanks to italocegatta.
+#' * **br_states_grid1:** Grid for the 27 states of Brazil. Thanks to italocegatta.
 #' @usage br_states_grid1
 #' @rdname grids
 #' @md
@@ -98,7 +98,7 @@ NULL
 
 #' @name sea_grid1
 #' @description
-#' * **sea_grid1:** Grid for South East Asian countries.. Thanks to jasonjb82.
+#' * **sea_grid1:** Grid for South East Asian countries. Thanks to jasonjb82.
 #' @usage sea_grid1
 #' @rdname grids
 #' @md
@@ -106,7 +106,7 @@ NULL
 
 #' @name mys_grid1
 #' @description
-#' * **mys_grid1:** Grid for Malaysian states and territories.. Thanks to jasonjb82.
+#' * **mys_grid1:** Grid for Malaysian states and territories. Thanks to jasonjb82.
 #' @usage mys_grid1
 #' @rdname grids
 #' @md
@@ -114,7 +114,7 @@ NULL
 
 #' @name fr_regions_grid1
 #' @description
-#' * **fr_regions_grid1:** Land and overseas regions of France. Codes are INSEE codes.. Thanks to mtmx.
+#' * **fr_regions_grid1:** Land and overseas regions of France. Codes are INSEE codes. Thanks to mtmx.
 #' @usage fr_regions_grid1
 #' @rdname grids
 #' @md
@@ -130,7 +130,7 @@ NULL
 
 #' @name us_or_counties_grid1
 #' @description
-#' * **us_or_counties_grid1:** Grid for Oregon counties.. Thanks to aosmith16.
+#' * **us_or_counties_grid1:** Grid for Oregon counties. Thanks to aosmith16.
 #' @usage us_or_counties_grid1
 #' @rdname grids
 #' @md
@@ -138,7 +138,7 @@ NULL
 
 #' @name us_wa_counties_grid1
 #' @description
-#' * **us_wa_counties_grid1:** Grid for Washington counties..
+#' * **us_wa_counties_grid1:** Grid for Washington counties.
 #' @usage us_wa_counties_grid1
 #' @rdname grids
 #' @md
@@ -146,7 +146,7 @@ NULL
 
 #' @name us_in_counties_grid1
 #' @description
-#' * **us_in_counties_grid1:** Grid for Indiana counties.. Thanks to nateapathy.
+#' * **us_in_counties_grid1:** Grid for Indiana counties. Thanks to nateapathy.
 #' @usage us_in_counties_grid1
 #' @rdname grids
 #' @md
@@ -154,7 +154,7 @@ NULL
 
 #' @name us_in_central_counties_grid1
 #' @description
-#' * **us_in_central_counties_grid1:** Grid for central Indiana counties.. Thanks to nateapathy.
+#' * **us_in_central_counties_grid1:** Grid for central Indiana counties. Thanks to nateapathy.
 #' @usage us_in_central_counties_grid1
 #' @rdname grids
 #' @md
@@ -162,7 +162,7 @@ NULL
 
 #' @name se_counties_grid1
 #' @description
-#' * **se_counties_grid1:** Grid for counties of Sweden.. Thanks to duleise.
+#' * **se_counties_grid1:** Grid for counties of Sweden. Thanks to duleise.
 #' @usage se_counties_grid1
 #' @rdname grids
 #' @md
@@ -170,7 +170,7 @@ NULL
 
 #' @name sf_bay_area_counties_grid1
 #' @description
-#' * **sf_bay_area_counties_grid1:** Grid of the 9 San Francisco Bay Area counties.. Thanks to Eunoia.
+#' * **sf_bay_area_counties_grid1:** Grid of the 9 San Francisco Bay Area counties. Thanks to Eunoia.
 #' @usage sf_bay_area_counties_grid1
 #' @rdname grids
 #' @md
@@ -178,7 +178,7 @@ NULL
 
 #' @name ua_region_grid1
 #' @description
-#' * **ua_region_grid1:** Grid of administrative divisions of Ukraine (24 oblasts, one autonomous region, and two cities).. Thanks to woldemarg.
+#' * **ua_region_grid1:** Grid of administrative divisions of Ukraine (24 oblasts, one autonomous region, and two cities). Thanks to woldemarg.
 #' @usage ua_region_grid1
 #' @rdname grids
 #' @md
@@ -186,7 +186,7 @@ NULL
 
 #' @name mx_state_grid1
 #' @description
-#' * **mx_state_grid1:** Grid layout for the states of Mexico.. Thanks to ikashnitsky.
+#' * **mx_state_grid1:** Grid layout for the states of Mexico. Thanks to ikashnitsky.
 #' @usage mx_state_grid1
 #' @rdname grids
 #' @md
@@ -194,7 +194,7 @@ NULL
 
 #' @name mx_state_grid2
 #' @description
-#' * **mx_state_grid2:** Grid layout for the states of Mexico.. Thanks to diegovalle.
+#' * **mx_state_grid2:** Grid layout for the states of Mexico. Thanks to diegovalle.
 #' @usage mx_state_grid2
 #' @rdname grids
 #' @md
@@ -202,7 +202,7 @@ NULL
 
 #' @name scotland_local_authority_grid1
 #' @description
-#' * **scotland_local_authority_grid1:** Grid layout for the local authorities of Scotland.. Thanks to davidhen.
+#' * **scotland_local_authority_grid1:** Grid layout for the local authorities of Scotland. Thanks to davidhen.
 #' @usage scotland_local_authority_grid1
 #' @rdname grids
 #' @md
@@ -218,7 +218,7 @@ NULL
 
 #' @name italy_grid1
 #' @description
-#' * **italy_grid1:** Grid layout for regions of Italy (in collaboration with Stella Cangelosi and Luciana Dalla Valle).. Thanks to JulianStander.
+#' * **italy_grid1:** Grid layout for regions of Italy (in collaboration with Stella Cangelosi and Luciana Dalla Valle). Thanks to JulianStander.
 #' @usage italy_grid1
 #' @rdname grids
 #' @md
@@ -226,7 +226,7 @@ NULL
 
 #' @name italy_grid2
 #' @description
-#' * **italy_grid2:** Grid layout for regions of Italy (in collaboration with Stella Cangelosi and Luciana Dalla Valle).. Thanks to JulianStander.
+#' * **italy_grid2:** Grid layout for regions of Italy (in collaboration with Stella Cangelosi and Luciana Dalla Valle). Thanks to JulianStander.
 #' @usage italy_grid2
 #' @rdname grids
 #' @md
@@ -234,7 +234,7 @@ NULL
 
 #' @name be_province_grid1
 #' @description
-#' * **be_province_grid1:** Grid layout for provinces of Belgium plus Brussels, including names in three languages (French, Dutch, English) and Belgium internal codes (NIS).. Thanks to ericlecoutre.
+#' * **be_province_grid1:** Grid layout for provinces of Belgium plus Brussels, including names in three languages (French, Dutch, English) and Belgium internal codes (NIS). Thanks to ericlecoutre.
 #' @usage be_province_grid1
 #' @rdname grids
 #' @md
@@ -242,7 +242,7 @@ NULL
 
 #' @name us_state_grid3
 #' @description
-#' * **us_state_grid3:** Grid layout for US states (including DC).. Thanks to kanishkamisra.
+#' * **us_state_grid3:** Grid layout for US states (including DC). Thanks to kanishkamisra.
 #' @usage us_state_grid3
 #' @rdname grids
 #' @md
@@ -250,7 +250,7 @@ NULL
 
 #' @name jp_prefs_grid1
 #' @description
-#' * **jp_prefs_grid1:** Grid layout for the prefectures of Japan.. Thanks to uribo.
+#' * **jp_prefs_grid1:** Grid layout for the prefectures of Japan. Thanks to uribo.
 #' @usage jp_prefs_grid1
 #' @rdname grids
 #' @md
@@ -258,7 +258,7 @@ NULL
 
 #' @name ng_state_grid1
 #' @description
-#' * **ng_state_grid1:** Grid layout for the 37 Federal States of Nigeria.. Thanks to aledemogr.
+#' * **ng_state_grid1:** Grid layout for the 37 Federal States of Nigeria. Thanks to aledemogr.
 #' @usage ng_state_grid1
 #' @rdname grids
 #' @md
@@ -266,7 +266,7 @@ NULL
 
 #' @name bd_upazila_grid1
 #' @description
-#' * **bd_upazila_grid1:** Grid layout for Bangladesh 64 Upazilas.. Thanks to aledemogr.
+#' * **bd_upazila_grid1:** Grid layout for Bangladesh 64 Upazilas. Thanks to aledemogr.
 #' @usage bd_upazila_grid1
 #' @rdname grids
 #' @md
@@ -274,7 +274,7 @@ NULL
 
 #' @name spain_prov_grid1
 #' @description
-#' * **spain_prov_grid1:** Grid layout for Provinces of Spain.. Thanks to kintero.
+#' * **spain_prov_grid1:** Grid layout for Provinces of Spain. Thanks to kintero.
 #' @usage spain_prov_grid1
 #' @rdname grids
 #' @md
@@ -282,7 +282,7 @@ NULL
 
 #' @name ch_cantons_grid1
 #' @description
-#' * **ch_cantons_grid1:** Grid layout for Cantons of Switzerland.. Thanks to tinu-schneider.
+#' * **ch_cantons_grid1:** Grid layout for Cantons of Switzerland. Thanks to tinu-schneider.
 #' @usage ch_cantons_grid1
 #' @rdname grids
 #' @md
@@ -290,7 +290,7 @@ NULL
 
 #' @name ch_cantons_grid2
 #' @description
-#' * **ch_cantons_grid2:** Grid layout for Cantons of Switzerland.. Thanks to rastrau.
+#' * **ch_cantons_grid2:** Grid layout for Cantons of Switzerland. Thanks to rastrau.
 #' @usage ch_cantons_grid2
 #' @rdname grids
 #' @md
@@ -298,7 +298,7 @@ NULL
 
 #' @name china_prov_grid1
 #' @description
-#' * **china_prov_grid1:** Grid layout for Provinces of China.. Thanks to weiyunna.
+#' * **china_prov_grid1:** Grid layout for Provinces of China. Thanks to weiyunna.
 #' @usage china_prov_grid1
 #' @rdname grids
 #' @md
@@ -306,7 +306,7 @@ NULL
 
 #' @name world_86countries_grid
 #' @description
-#' * **world_86countries_grid:** Grid layout for 86 countries in the world.. Thanks to akangsha.
+#' * **world_86countries_grid:** Grid layout for 86 countries in the world. Thanks to akangsha.
 #' @usage world_86countries_grid
 #' @rdname grids
 #' @md
@@ -314,7 +314,7 @@ NULL
 
 #' @name se_counties_grid2
 #' @description
-#' * **se_counties_grid2:** Grid for counties of Sweden.. Thanks to richardohrvall.
+#' * **se_counties_grid2:** Grid for counties of Sweden. Thanks to richardohrvall.
 #' @usage se_counties_grid2
 #' @rdname grids
 #' @md
@@ -322,7 +322,7 @@ NULL
 
 #' @name uk_regions1
 #' @description
-#' * **uk_regions1:** Grid for regions of the UK (aka EU standard NUTS 1 areas).. Thanks to paulb20.
+#' * **uk_regions1:** Grid for regions of the UK (aka EU standard NUTS 1 areas). Thanks to paulb20.
 #' @usage uk_regions1
 #' @rdname grids
 #' @md
@@ -330,7 +330,7 @@ NULL
 
 #' @name us_state_contiguous_grid1
 #' @description
-#' * **us_state_contiguous_grid1:** Grid layout for the contiguous US states (including DC).. Thanks to andrewsr.
+#' * **us_state_contiguous_grid1:** Grid layout for the contiguous US states (including DC). Thanks to andrewsr.
 #' @usage us_state_contiguous_grid1
 #' @rdname grids
 #' @md
@@ -338,7 +338,7 @@ NULL
 
 #' @name sk_province_grid1
 #' @description
-#' * **sk_province_grid1:** Grid layout for South Korean sis and dos (metropolitan/special/autonomous cities and provinces).. Thanks to heon131.
+#' * **sk_province_grid1:** Grid layout for South Korean sis and dos (metropolitan/special/autonomous cities and provinces). Thanks to heon131.
 #' @usage sk_province_grid1
 #' @rdname grids
 #' @md
@@ -346,7 +346,7 @@ NULL
 
 #' @name ch_aargau_districts_grid1
 #' @description
-#' * **ch_aargau_districts_grid1:** Grid layout for Districts of the Canton of Aargau, Switzerland.. Thanks to zumbov2.
+#' * **ch_aargau_districts_grid1:** Grid layout for Districts of the Canton of Aargau, Switzerland. Thanks to zumbov2.
 #' @usage ch_aargau_districts_grid1
 #' @rdname grids
 #' @md
@@ -354,7 +354,7 @@ NULL
 
 #' @name jo_gov_grid1
 #' @description
-#' * **jo_gov_grid1:** Grid layout for Governorates of Jordan.. Thanks to aledemogr.
+#' * **jo_gov_grid1:** Grid layout for Governorates of Jordan. Thanks to aledemogr.
 #' @usage jo_gov_grid1
 #' @rdname grids
 #' @md
@@ -362,7 +362,7 @@ NULL
 
 #' @name es_autonomous_communities_grid1
 #' @description
-#' * **es_autonomous_communities_grid1:** Grid layout for Spanish 'Comunidades Autónomas'.. Thanks to JoseAntonioOrtega.
+#' * **es_autonomous_communities_grid1:** Grid layout for Spanish 'Comunidades Autónomas'. Thanks to JoseAntonioOrtega.
 #' @usage es_autonomous_communities_grid1
 #' @rdname grids
 #' @md
@@ -370,7 +370,7 @@ NULL
 
 #' @name spain_prov_grid2
 #' @description
-#' * **spain_prov_grid2:** Grid layout for Provinces of Spain.. Thanks to JoseAntonioOrtega.
+#' * **spain_prov_grid2:** Grid layout for Provinces of Spain. Thanks to JoseAntonioOrtega.
 #' @usage spain_prov_grid2
 #' @rdname grids
 #' @md
@@ -378,7 +378,7 @@ NULL
 
 #' @name world_countries_grid1
 #' @description
-#' * **world_countries_grid1:** Grid layout for countries of the world, with a few exclusions. See .. Thanks to JoseAntonioOrtega.
+#' * **world_countries_grid1:** Grid layout for countries of the world, with a few exclusions. See . Thanks to JoseAntonioOrtega.
 #' @usage world_countries_grid1
 #' @rdname grids
 #' @md
@@ -386,7 +386,7 @@ NULL
 
 #' @name br_states_grid2
 #' @description
-#' * **br_states_grid2:** Grid for the 27 states of Brazil.. Thanks to hafen.
+#' * **br_states_grid2:** Grid for the 27 states of Brazil. Thanks to hafen.
 #' @usage br_states_grid2
 #' @rdname grids
 #' @md
@@ -394,7 +394,7 @@ NULL
 
 #' @name china_city_grid1
 #' @description
-#' * **china_city_grid1:** Grid layout of cities in China.. Thanks to CharleneDeng1.
+#' * **china_city_grid1:** Grid layout of cities in China. Thanks to CharleneDeng1.
 #' @usage china_city_grid1
 #' @rdname grids
 #' @md
@@ -402,7 +402,7 @@ NULL
 
 #' @name kr_seoul_district_grid1
 #' @description
-#' * **kr_seoul_district_grid1:** Grid layout of Seoul's 25 districts.. Thanks to yonghah.
+#' * **kr_seoul_district_grid1:** Grid layout of Seoul's 25 districts. Thanks to yonghah.
 #' @usage kr_seoul_district_grid1
 #' @rdname grids
 #' @md
@@ -410,7 +410,7 @@ NULL
 
 #' @name nz_regions_grid1
 #' @description
-#' * **nz_regions_grid1:** Grid layout for regions of New Zealand.. Thanks to pierreroudier.
+#' * **nz_regions_grid1:** Grid layout for regions of New Zealand. Thanks to pierreroudier.
 #' @usage nz_regions_grid1
 #' @rdname grids
 #' @md
@@ -418,7 +418,7 @@ NULL
 
 #' @name sl_regions_grid1
 #' @description
-#' * **sl_regions_grid1:** Grid layout of Slovenian regions.. Thanks to SR1986.
+#' * **sl_regions_grid1:** Grid layout of Slovenian regions. Thanks to SR1986.
 #' @usage sl_regions_grid1
 #' @rdname grids
 #' @md
@@ -426,7 +426,7 @@ NULL
 
 #' @name us_census_div_grid1
 #' @description
-#' * **us_census_div_grid1:** Grid layout of US Census divisions.. Thanks to mkiang.
+#' * **us_census_div_grid1:** Grid layout of US Census divisions. Thanks to mkiang.
 #' @usage us_census_div_grid1
 #' @rdname grids
 #' @md
@@ -442,7 +442,7 @@ NULL
 
 #' @name us_nh_counties_grid1
 #' @description
-#' * **us_nh_counties_grid1:** Grid layout for the 10 counties in New Hampshire.. Thanks to ghost.
+#' * **us_nh_counties_grid1:** Grid layout for the 10 counties in New Hampshire. Thanks to ghost.
 #' @usage us_nh_counties_grid1
 #' @rdname grids
 #' @md
@@ -450,7 +450,7 @@ NULL
 
 #' @name china_prov_grid2
 #' @description
-#' * **china_prov_grid2:** Grid layout for Provinces of China.. Thanks to jw2531.
+#' * **china_prov_grid2:** Grid layout for Provinces of China. Thanks to jw2531.
 #' @usage china_prov_grid2
 #' @rdname grids
 #' @md
@@ -482,7 +482,7 @@ NULL
 
 #' @name ar_cordoba_dep_grid1
 #' @description
-#' * **ar_cordoba_dep_grid1:** Grid layout for departments of Cordoba province in Argentina.. Thanks to TuQmano.
+#' * **ar_cordoba_dep_grid1:** Grid layout for departments of Cordoba province in Argentina. Thanks to TuQmano.
 #' @usage ar_cordoba_dep_grid1
 #' @rdname grids
 #' @md
@@ -490,7 +490,7 @@ NULL
 
 #' @name us_fl_counties_grid1
 #' @description
-#' * **us_fl_counties_grid1:** Grid for Florida counties.. Thanks to ejr248.
+#' * **us_fl_counties_grid1:** Grid for Florida counties. Thanks to ejr248.
 #' @usage us_fl_counties_grid1
 #' @rdname grids
 #' @md
@@ -498,7 +498,7 @@ NULL
 
 #' @name ar_buenosaires_communes_grid1
 #' @description
-#' * **ar_buenosaires_communes_grid1:** Grid for communes of Buenos Aires, Argentina.. Thanks to TuQmano.
+#' * **ar_buenosaires_communes_grid1:** Grid for communes of Buenos Aires, Argentina. Thanks to TuQmano.
 #' @usage ar_buenosaires_communes_grid1
 #' @rdname grids
 #' @md
@@ -506,7 +506,7 @@ NULL
 
 #' @name nz_regions_grid2
 #' @description
-#' * **nz_regions_grid2:** Grid layout for regions of New Zealand.. Thanks to pierreroudier.
+#' * **nz_regions_grid2:** Grid layout for regions of New Zealand. Thanks to pierreroudier.
 #' @usage nz_regions_grid2
 #' @rdname grids
 #' @md
@@ -514,7 +514,7 @@ NULL
 
 #' @name oecd_grid1
 #' @description
-#' * **oecd_grid1:** Grid layout for OECD member countries.. Thanks to arcruz0.
+#' * **oecd_grid1:** Grid layout for OECD member countries. Thanks to arcruz0.
 #' @usage oecd_grid1
 #' @rdname grids
 #' @md
@@ -1162,7 +1162,7 @@ NULL
 
 #' @name us_state_grid8
 #' @description
-#' * **us_state_grid8:** Grid map of US States including Washington, D.C.. Thanks to krothkin.
+#' * **us_state_grid8:** Grid map of US States including Washington, D.C. Thanks to krothkin.
 #' @usage us_state_grid8
 #' @rdname grids
 #' @md
@@ -1170,7 +1170,7 @@ NULL
 
 #' @name us_state_grid9
 #' @description
-#' * **us_state_grid9:** Grid map of US States including Washington, D.C.. Thanks to krothkin.
+#' * **us_state_grid9:** Grid map of US States including Washington, D.C. Thanks to krothkin.
 #' @usage us_state_grid9
 #' @rdname grids
 #' @md
@@ -1498,7 +1498,7 @@ NULL
 
 #' @name in_state_ut_grid4
 #' @description
-#' * **in_state_ut_grid4:** India states and union territories facet grid. Changes compared to previous grid: now the following union territories are included as well: Chandigarh, Delhi, Lakshadweep, Andaman and Nicobar Islands, Ladakh.. Thanks to rishabhshah-92.
+#' * **in_state_ut_grid4:** India states and union territories facet grid. Changes compared to previous grid: now the following union territories are included as well: Chandigarh, Delhi, Lakshadweep, Andaman and Nicobar Islands, Ladakh. Thanks to rishabhshah-92.
 #' @usage in_state_ut_grid4
 #' @rdname grids
 #' @md
@@ -1732,6 +1732,566 @@ NULL
 #' @description
 #' * **us_mn_counties_grid1:** Grid of Counties of Minnesota. Thanks to chadrent.
 #' @usage us_mn_counties_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name cl_regions_grid1
+#' @description
+#' * **cl_regions_grid1:** Grid of the regions of Chile. Thanks to danipmf22.
+#' @usage cl_regions_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name tz_itb_sentinel_districts_grid1
+#' @description
+#' * **tz_itb_sentinel_districts_grid1:** Grid of the districts in Tanzania Mainland that served as sentinel sites for a nationally representative rolling survey of mosquito and human behavior from 2020 to 2023. Thanks to Xlbrian.
+#' @usage tz_itb_sentinel_districts_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name pacific_islands_grid1
+#' @description
+#' * **pacific_islands_grid1:** Grid of Pacific island countries and territories. Thanks to kaokaohty.
+#' @usage pacific_islands_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name id_kulon_progo_wates_villages_grid1
+#' @description
+#' * **id_kulon_progo_wates_villages_grid1:** Grid of the villages (kalurahan) of Wates district in Kulon Progo Regency, Yogyakarta, Indonesia. Thanks to jatjogja1-git.
+#' @usage id_kulon_progo_wates_villages_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name ve_states_grid1
+#' @description
+#' * **ve_states_grid1:** Grid of the states of Venezuela. Thanks to pablohernandezb.
+#' @usage ve_states_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name cm_regions_grid1
+#' @description
+#' * **cm_regions_grid1:** Grid of the regions of Cameroon. Thanks to breslowday.
+#' @usage cm_regions_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name fr_bas_rhin_epci_grid1
+#' @description
+#' * **fr_bas_rhin_epci_grid1:** Grid of the intercommunalities (EPCI) of the Bas-Rhin department of France. Thanks to lucachiarizia.
+#' @usage fr_bas_rhin_epci_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name in_haryana_districts_grid1
+#' @description
+#' * **in_haryana_districts_grid1:** Grid of the districts of the state of Haryana, India. Thanks to Aditya-Dahiya.
+#' @usage in_haryana_districts_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name np_districts_grid1
+#' @description
+#' * **np_districts_grid1:** Grid of the 75 districts of Nepal, as defined before 2017. Thanks to aledemogr.
+#' @usage np_districts_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name id_provinces_grid1
+#' @description
+#' * **id_provinces_grid1:** Grid of the 34 provinces of Indonesia, as defined before 2022. Thanks to dioariadi.
+#' @usage id_provinces_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name mr_regions_grid1
+#' @description
+#' * **mr_regions_grid1:** Grid of the regions of Mauritania, with Nouakchott split into three. Thanks to lvcooper.
+#' @usage mr_regions_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name ru_krasnoyarsk_districts_grid1
+#' @description
+#' * **ru_krasnoyarsk_districts_grid1:** Grid of the districts of Krasnoyarsk Krai, Russia, with names in Russian. Thanks to materov.
+#' @usage ru_krasnoyarsk_districts_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name us_pa_philadelphia_zips_grid1
+#' @description
+#' * **us_pa_philadelphia_zips_grid1:** Grid of the zip codes of Philadelphia, Pennsylvania. Thanks to armchairepi.
+#' @usage us_pa_philadelphia_zips_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name world_fao_regions_grid1
+#' @description
+#' * **world_fao_regions_grid1:** Grid of the world regions used by the FAO. Thanks to Aditya-Dahiya.
+#' @usage world_fao_regions_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name cd_provinces_grid1
+#' @description
+#' * **cd_provinces_grid1:** Grid of the 26 provinces of the Democratic Republic of the Congo. Thanks to sinayokoa.
+#' @usage cd_provinces_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name cd_provinces_grid2
+#' @description
+#' * **cd_provinces_grid2:** Alternative grid of the 26 provinces of the Democratic Republic of the Congo. Thanks to Rene-Jubile.
+#' @usage cd_provinces_grid2
+#' @rdname grids
+#' @md
+NULL
+
+#' @name cd_provinces_grid3
+#' @description
+#' * **cd_provinces_grid3:** Alternative grid of the 26 provinces of the Democratic Republic of the Congo. Thanks to hannahslater.
+#' @usage cd_provinces_grid3
+#' @rdname grids
+#' @md
+NULL
+
+#' @name latam_countries_18_grid1
+#' @description
+#' * **latam_countries_18_grid1:** Grid of the 18 presidential republics of Latin America commonly used in political science. Thanks to pablohernandezb.
+#' @usage latam_countries_18_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name latam_countries_20_grid1
+#' @description
+#' * **latam_countries_20_grid1:** Grid of 20 Latin American countries, adding Cuba and Haiti to the 18 presidential republics. Thanks to pablohernandezb.
+#' @usage latam_countries_20_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name latam_countries_21_grid1
+#' @description
+#' * **latam_countries_21_grid1:** Grid of 21 Latin American countries. Thanks to asaha2211.
+#' @usage latam_countries_21_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name us_principal_aquifers_grid1
+#' @description
+#' * **us_principal_aquifers_grid1:** Grid of the principal aquifers of the United States, as defined by the USGS. Thanks to rebeccasomerville.
+#' @usage us_principal_aquifers_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name us_co_counties_grid1
+#' @description
+#' * **us_co_counties_grid1:** Grid of the counties of Colorado. Thanks to uriellomeli.
+#' @usage us_co_counties_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name no_counties_grid3
+#' @description
+#' * **no_counties_grid3:** Alternative grid of the 11 counties of Norway in use from 2020 to 2023. Thanks to javiereliomedina.
+#' @usage no_counties_grid3
+#' @rdname grids
+#' @md
+NULL
+
+#' @name gr_nuts2_grid1
+#' @description
+#' * **gr_nuts2_grid1:** Grid of the NUTS 2 regions of Greece, with names in English and Greek. Thanks to Stavrakoudis.
+#' @usage gr_nuts2_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name ua_region_grid2
+#' @description
+#' * **ua_region_grid2:** Grid of the regions of Ukraine without the cities of Kyiv and Sevastopol. Thanks to AliceUborevich.
+#' @usage ua_region_grid2
+#' @rdname grids
+#' @md
+NULL
+
+#' @name it_lombardia_provinces_grid1
+#' @description
+#' * **it_lombardia_provinces_grid1:** Grid of the provinces of Lombardy, Italy. Thanks to PackedC.
+#' @usage it_lombardia_provinces_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name de_hydrogeological_regions_grid1
+#' @description
+#' * **de_hydrogeological_regions_grid1:** Grid of the major hydrogeological regions (hydrogeologische Großräume) of Germany. Thanks to MxNl.
+#' @usage de_hydrogeological_regions_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name uk_itl2_regions_grid1
+#' @description
+#' * **uk_itl2_regions_grid1:** Grid of the 41 International Territorial Level 2 regions of the UK. Thanks to TheGalgut.
+#' @usage uk_itl2_regions_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name us_wildfire_crisis_landscapes_grid1
+#' @description
+#' * **us_wildfire_crisis_landscapes_grid1:** Grid of the USDA Forest Service Wildfire Crisis Strategy priority landscapes. Thanks to codyevers.
+#' @usage us_wildfire_crisis_landscapes_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name us_ny_nyc_boroughs_grid1
+#' @description
+#' * **us_ny_nyc_boroughs_grid1:** Grid of the five boroughs of New York City. Thanks to thisislangdong.
+#' @usage us_ny_nyc_boroughs_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name us_ny_nyc_boroughs_grid2
+#' @description
+#' * **us_ny_nyc_boroughs_grid2:** Alternative grid of the five boroughs of New York City. Thanks to kamari321.
+#' @usage us_ny_nyc_boroughs_grid2
+#' @rdname grids
+#' @md
+NULL
+
+#' @name us_il_counties_grid2
+#' @description
+#' * **us_il_counties_grid2:** Alternative grid of the counties of Illinois. Thanks to XinyuW-hub.
+#' @usage us_il_counties_grid2
+#' @rdname grids
+#' @md
+NULL
+
+#' @name aus_gccsa_grid1
+#' @description
+#' * **aus_gccsa_grid1:** Grid of the Australian Bureau of Statistics Greater Capital City and Rest of State areas.
+#' @usage aus_gccsa_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name ru_federal_subjects_grid3
+#' @description
+#' * **ru_federal_subjects_grid3:** Grid of the federal subjects claimed by Russia in 2022, including Crimea and Sevastopol, with English names and ISO 3166-2 codes. Thanks to abessudnov.
+#' @usage ru_federal_subjects_grid3
+#' @rdname grids
+#' @md
+NULL
+
+#' @name us_pa_counties_grid2
+#' @description
+#' * **us_pa_counties_grid2:** Alternative grid of the counties of Pennsylvania. Thanks to lyriodendron.
+#' @usage us_pa_counties_grid2
+#' @rdname grids
+#' @md
+NULL
+
+#' @name br_mg_microregions_grid1
+#' @description
+#' * **br_mg_microregions_grid1:** Grid of the microregions of Minas Gerais, Brazil. Thanks to joao-med.
+#' @usage br_mg_microregions_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name us_ca_sf_zips_grid1
+#' @description
+#' * **us_ca_sf_zips_grid1:** Grid of the main zip codes of San Francisco, California. Thanks to jonspring.
+#' @usage us_ca_sf_zips_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name us_nca4_regions_grid1
+#' @description
+#' * **us_nca4_regions_grid1:** Grid of the regions in the Fourth US National Climate Assessment. Thanks to vargovargo.
+#' @usage us_nca4_regions_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name us_mn_counties_grid2
+#' @description
+#' * **us_mn_counties_grid2:** Alternative grid of the counties of Minnesota. Thanks to chadrent.
+#' @usage us_mn_counties_grid2
+#' @rdname grids
+#' @md
+NULL
+
+#' @name kr_seoul_district_grid3
+#' @description
+#' * **kr_seoul_district_grid3:** Alternative grid of the districts of Seoul, with names in Korean. Thanks to 2stndard.
+#' @usage kr_seoul_district_grid3
+#' @rdname grids
+#' @md
+NULL
+
+#' @name kr_seoul_district_grid4
+#' @description
+#' * **kr_seoul_district_grid4:** Alternative grid of the districts of Seoul, with names in English and Korean. Thanks to sigmafelix.
+#' @usage kr_seoul_district_grid4
+#' @rdname grids
+#' @md
+NULL
+
+#' @name who_europe_countries_grid1
+#' @description
+#' * **who_europe_countries_grid1:** Grid of the 53 countries in the WHO European Region. Thanks to hshwong.
+#' @usage who_europe_countries_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name br_states_grid4
+#' @description
+#' * **br_states_grid4:** Alternative grid of the states of Brazil. Thanks to gmendesb.
+#' @usage br_states_grid4
+#' @rdname grids
+#' @md
+NULL
+
+#' @name ru_spb_districts_grid1
+#' @description
+#' * **ru_spb_districts_grid1:** Grid of the districts of Saint Petersburg, Russia, with names in Russian. Thanks to neuhart-da.
+#' @usage ru_spb_districts_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name us_new_england_counties_grid1
+#' @description
+#' * **us_new_england_counties_grid1:** Grid of the counties of the New England states. Thanks to ahcyip.
+#' @usage us_new_england_counties_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name bird_conservation_regions_grid1
+#' @description
+#' * **bird_conservation_regions_grid1:** Grid of the Bird Conservation Regions of the US and Canada. Thanks to BrandonEdwards.
+#' @usage bird_conservation_regions_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name medieval_islamic_provinces_grid1
+#' @description
+#' * **medieval_islamic_provinces_grid1:** Grid of the major provinces of the medieval Islamic world in the 10th and 11th centuries. Thanks to maximromanov.
+#' @usage medieval_islamic_provinces_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name br_am_health_regions_grid1
+#' @description
+#' * **br_am_health_regions_grid1:** Grid of the health regions of the state of Amazonas, Brazil. Thanks to danielbarrosbio.
+#' @usage br_am_health_regions_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name ar_buenosaires_conurbano_grid2
+#' @description
+#' * **ar_buenosaires_conurbano_grid2:** Grid of the Buenos Aires metropolitan area, using a 25-unit definition of the conurbano. Thanks to SantiagoEsteban.
+#' @usage ar_buenosaires_conurbano_grid2
+#' @rdname grids
+#' @md
+NULL
+
+#' @name africa_countries_grid2
+#' @description
+#' * **africa_countries_grid2:** Alternative grid of the countries of Africa, with island nations placed closer to their locations. Thanks to cdtrich.
+#' @usage africa_countries_grid2
+#' @rdname grids
+#' @md
+NULL
+
+#' @name eeg_biosemi_64_channels_grid1
+#' @description
+#' * **eeg_biosemi_64_channels_grid1:** Grid of the electrode positions on a 64-channel BioSemi EEG cap. Thanks to jaromilfrossard.
+#' @usage eeg_biosemi_64_channels_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name sg_towns_grid1
+#' @description
+#' * **sg_towns_grid1:** Grid of the towns of Singapore. Thanks to jwteng.
+#' @usage sg_towns_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name us_de_counties_grid1
+#' @description
+#' * **us_de_counties_grid1:** Grid of the counties of Delaware. Thanks to stedy.
+#' @usage us_de_counties_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name south_america_countries_grid1
+#' @description
+#' * **south_america_countries_grid1:** Grid of the 13 countries and territories of South America. Thanks to jmcastagnetto.
+#' @usage south_america_countries_grid1
+#' @rdname grids
+#' @md
+NULL
+
+#' @name co_departments_grid4
+#' @description
+#' * **co_departments_grid4:** Alternative grid of the departments of Colombia. Thanks to danipmf22.
+#' @usage co_departments_grid4
+#' @rdname grids
+#' @md
+NULL
+
+#' @name co_departments_grid5
+#' @description
+#' * **co_departments_grid5:** Alternative grid of the departments of Colombia and Bogotá, with ISO 3166-2 and DANE codes. Thanks to jsbarriosmunal.
+#' @usage co_departments_grid5
+#' @rdname grids
+#' @md
+NULL
+
+#' @name china_prov_grid3
+#' @description
+#' * **china_prov_grid3:** Alternative grid of the provinces of China. Thanks to xingqi0116.
+#' @usage china_prov_grid3
+#' @rdname grids
+#' @md
+NULL
+
+#' @name china_prov_grid4
+#' @description
+#' * **china_prov_grid4:** Grid of 31 provinces of mainland China, with names in English and Chinese, used by the GCAM model. Thanks to fightingGCAM.
+#' @usage china_prov_grid4
+#' @rdname grids
+#' @md
+NULL
+
+#' @name mx_state_grid4
+#' @description
+#' * **mx_state_grid4:** Alternative grid of the states of Mexico, using the layout proposed by Victor M. Garcia-Guerrero. Thanks to vicmgg.
+#' @usage mx_state_grid4
+#' @rdname grids
+#' @md
+NULL
+
+#' @name in_state_ut_grid5
+#' @description
+#' * **in_state_ut_grid5:** Alternative grid of the states and major union territories of India, including Ladakh. Thanks to JediPro.
+#' @usage in_state_ut_grid5
+#' @rdname grids
+#' @md
+NULL
+
+#' @name india_grid3
+#' @description
+#' * **india_grid3:** Alternative grid of the states of India. Thanks to JediPro.
+#' @usage india_grid3
+#' @rdname grids
+#' @md
+NULL
+
+#' @name in_state_ut_grid6
+#' @description
+#' * **in_state_ut_grid6:** Alternative grid of all states and union territories of India. Thanks to Gulshan630.
+#' @usage in_state_ut_grid6
+#' @rdname grids
+#' @md
+NULL
+
+#' @name us_state_contiguous_grid2
+#' @description
+#' * **us_state_contiguous_grid2:** Alternative grid of the contiguous US states and the District of Columbia. Thanks to YasharMakhtoumi.
+#' @usage us_state_contiguous_grid2
+#' @rdname grids
+#' @md
+NULL
+
+#' @name us_states_territories_grid3
+#' @description
+#' * **us_states_territories_grid3:** Alternative grid of the US states, the District of Columbia and the territories. Thanks to rogin123.
+#' @usage us_states_territories_grid3
+#' @rdname grids
+#' @md
+NULL
+
+#' @name us_ga_counties_grid2
+#' @description
+#' * **us_ga_counties_grid2:** Alternative, more compact grid of the counties of Georgia. Thanks to pjm407.
+#' @usage us_ga_counties_grid2
+#' @rdname grids
+#' @md
+NULL
+
+#' @name ch_cantons_grid3
+#' @description
+#' * **ch_cantons_grid3:** Alternative grid of the cantons of Switzerland, with names in the local language, German, French, Italian and English. Thanks to AlexanderAriu.
+#' @usage ch_cantons_grid3
+#' @rdname grids
+#' @md
+NULL
+
+#' @name us_state_without_DC_grid4
+#' @description
+#' * **us_state_without_DC_grid4:** Grid of the 50 US states without DC, with Alaska and Hawaii in the bottom row. Thanks to nosheal.
+#' @usage us_state_without_DC_grid4
+#' @rdname grids
+#' @md
+NULL
+
+#' @name ie_counties_grid4
+#' @description
+#' * **ie_counties_grid4:** Alternative grid of the counties of Ireland, with Tipperary split into North and South. Codes are the car number plate abbreviations. Thanks to Connoll.
+#' @usage ie_counties_grid4
+#' @rdname grids
+#' @md
+NULL
+
+#' @name ro_counties_grid4
+#' @description
+#' * **ro_counties_grid4:** Alternative grid of the counties (județe) of Romania, including Bucharest. Thanks to bogdanantonescu.
+#' @usage ro_counties_grid4
+#' @rdname grids
+#' @md
+NULL
+
+#' @name us_state_without_DC_AK_HI_grid2
+#' @description
+#' * **us_state_without_DC_AK_HI_grid2:** Grid of the 48 contiguous US states without DC. Thanks to artercalvin.
+#' @usage us_state_without_DC_AK_HI_grid2
 #' @rdname grids
 #' @md
 NULL
