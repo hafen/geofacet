@@ -17,3 +17,4 @@ geofacet.code-workspace
 ^revdep$
 ^\.github$
 ^CRAN-SUBMISSION$
+^\.vscode$

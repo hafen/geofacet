@@ -21,6 +21,9 @@ or a data.frame object containing a grid (e.g. an output from `grid_design()` or
 \description{
 Arrange a sequence of geographical panels into a grid that preserves some geographical orientation
 }
+\details{
+Layers that bring their own data (for example, text annotations meant for specific panels) are matched to the grid when \code{facet_geo()} is added to the plot. Add \code{facet_geo()} after those layers, or their data will appear in every panel. Rows with a missing value in the facet column are removed, since they have no place in the grid.
+}
 \examples{
 \dontrun{
 library(ggplot2)

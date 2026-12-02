@@ -1,3 +1,14 @@
+Version 0.2.5
+----------------------------------------------------------------------
+
+- Fix panels being drawn in the wrong grid positions with ggplot2 4.0 (#448, #454, #459)
+- Add 70 new grids
+- Remove rows with a missing value in the facet column, where they used to cause an error (#362)
+- Make grid objects work with dplyr and other vctrs-based tools by putting the `geofacet_grid` class before `data.frame` (#437)
+- Remove the strips of empty grid cells when `strip.position` is "left", "right" or "bottom" (#237)
+- Ignore `dir` in `facet_geo()` with a message, since the grid sets the panel positions (#236)
+- Document that layers with their own data should come before `facet_geo()` (#133)
+
 Version 0.2.4
 ----------------------------------------------------------------------
 

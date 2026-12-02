@@ -6,6 +6,7 @@
 #' or a data.frame object containing a grid (e.g. an output from `grid_design()` or `grid_auto()`)
 #' @param label an optional string denoting the name of a column in \code{grid} to use for facet labels. If NULL, the variable that best matches that in the data specified with \code{facets} will be used for the facet labels.
 #' @param move_axes should axis labels and ticks be moved to the closest panel along the margins?
+#' @details Layers that bring their own data (for example, text annotations meant for specific panels) are matched to the grid when \code{facet_geo()} is added to the plot. Add \code{facet_geo()} after those layers, or their data will appear in every panel. Rows with a missing value in the facet column are removed, since they have no place in the grid.
 #' @example man-roxygen/ex-facet_geo.R
 #' @export
 facet_geo <- function(facets, ..., grid = "us_state_grid1", label = NULL, move_axes = TRUE) {
@@ -46,6 +47,12 @@ ggplot_add.facet_geo_spec <- function(object, plot, object_name, ...) {
     message_nice("replacing user-specified 'nrow'")
   if (!is.null(object$drop))
     message_nice("replacing user-specified 'drop'")
+  # the grid sets the panel positions, so a fill direction does not apply
+  # (see issue #236)
+  if (!is.null(object$dir)) {
+    message_nice("Note: 'dir' does not apply to facet_geo() and will be ignored.")
+    object$dir <- NULL
+  }
 
   object$nrow <- max(grd$row)
   object$ncol <- max(grd$col)
@@ -139,7 +146,15 @@ get_geofacet_grob <- function(x) {
   }
 
   idx <- which(is.na(grd$label))
-  tmp <- setdiff(g$layout$name, c(grd$strip[idx], grd$panel[idx], extra_rgx))
+  # strips can be on any side (strip.position), so remove empty cells' strips
+  # on all sides (see issue #237); ggplot2 names top/bottom strips by
+  # column then row, and left/right strips by row then column
+  blank_strips <- c(
+    paste0("strip-", rep(c("t", "b"), each = length(idx)), "-",
+      grd$col[idx], "-", grd$row[idx]),
+    paste0("strip-", rep(c("l", "r"), each = length(idx)), "-",
+      grd$row[idx], "-", grd$col[idx]))
+  tmp <- setdiff(g$layout$name, c(blank_strips, grd$panel[idx], extra_rgx))
   # rgx <- paste0("(^", paste(tmp, collapse = "$|^"), "$)")
 
   # TODO: look into using extra grid space to draw cartographic map
@@ -296,8 +311,7 @@ grid_design <- function(data = NULL, img = NULL, label = "code", auto_img = TRUE
   if (Sys.getenv("GEOFACET_PKG_TESTING") == "") browseURL(URLencode(url))
 }
 
-#' @importFrom httr2 request req_headers req_body_file req_perform resp_status
-#'   resp_body_json
+#' @importFrom httr2 request req_headers req_body_file req_perform resp_status resp_body_json
 upload_image <- function(path) {
   req <- httr2::request("https://api.imgur.com/3/image") |>
     httr2::req_headers(Authorization = "Client-ID 1bb8a830d134946") |>
@@ -469,6 +483,14 @@ get_full_geo_grid <- function(grid) {
 }
 
 get_full_geo_data <- function(d, grd, facet_col, label_col = NULL, other_data) {
+  # rows with a missing facet value have no place in the grid (see issue #362)
+  na_rows <- is.na(d[[facet_col]])
+  if (any(na_rows)) {
+    message_nice("Removing ", sum(na_rows), " row(s) with a missing value in the ",
+      "facet_geo column '", facet_col, "'.")
+    d <- d[!na_rows, ]
+  }
+
   # check to make sure facet_col data matches that of grd
   ul <- unique(d[[facet_col]])
   set_nms <- c("row", "col", "panel", "strip")
@@ -502,6 +524,7 @@ get_full_geo_data <- function(d, grd, facet_col, label_col = NULL, other_data) {
 
   for (ii in seq_along(other_data)) {
     if (!inherits(other_data[[ii]], "waiver") && facet_col %in% names(other_data[[ii]])) {
+      other_data[[ii]] <- other_data[[ii]][!is.na(other_data[[ii]][[facet_col]]), ]
       conv_idx <- match(other_data[[ii]][[facet_col]], grd$label)
       other_data[[ii]]$facet_col <- grd[[label_col]][conv_idx]
       other_data[[ii]]$facet_col <- factor(other_data[[ii]]$facet_col, levels = tmp)
