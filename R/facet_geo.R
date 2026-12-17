@@ -50,7 +50,7 @@ ggplot_add.facet_geo_spec <- function(object, plot, object_name, ...) {
   # the grid sets the panel positions, so a fill direction does not apply
   # (see issue #236)
   if (!is.null(object$dir)) {
-    message_nice("Note: 'dir' does not apply to facet_geo() and will be ignored.")
+    message_nice("'dir' does not apply to facet_geo() and will be ignored.")
     object$dir <- NULL
   }
 
