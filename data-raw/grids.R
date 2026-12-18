@@ -1,5 +1,13 @@
-url <- "https://raw.githubusercontent.com/hafen/grid-designer/master/grid_list.json"
+base_url <- "https://raw.githubusercontent.com/hafen/grid-designer/master"
+
+url <- sprintf("%s/grid_list.json", base_url)
 grid_list <- jsonlite::fromJSON(url)
+
+save_grid <- function(x, res) {
+  class(res) <- c("geofacet_grid", "data.frame")
+  assign(x, res)
+  save(list = x, file = file.path("data", paste0(x, ".rda")), compress = "bzip2")
+}
 
 ## read in any that haven't been stored in package yet
 ##---------------------------------------------------------
@@ -15,22 +23,24 @@ sort(nchar(grid_list$ref_img))
 
 lapply(nms, function(x) {
   message(x)
-  urlstr <- sprintf("https://raw.githubusercontent.com/hafen/grid-designer/master/grids/%s.csv", x)
-  # tmp <- utils::read.csv(url, stringsAsFactors = FALSE, nrows = 1)
-  # # all columns other than "row" and "col" will be strings (names and codes)
-  # cls <- ifelse(names(tmp) %in% c("row", "col"), "integer", "character")
-  # # use read.csv simply because it means one less dependency...
-  # res <- utils::read.csv(url, colClasses = cls, stringsAsFactors = FALSE, na.strings = NULL)
-  res <- data.frame(readr::read_csv(url(urlstr), na = ""))
-  class(res) <- c("data.frame", "geofacet_grid")
-  assign(x, res)
-  eval(parse(text = sprintf("usethis::use_data(%s, overwrite = TRUE)", x)))
+  urlstr <- sprintf("%s/grids/%s.csv", base_url, x)
+  res <- data.frame(readr::read_csv(url(urlstr), na = "", show_col_types = FALSE))
+  save_grid(x, res)
 })
+
+# the "geofacet_grid" class must come before "data.frame" so that dplyr and
+# other vctrs-based tools treat grids as data frames (see issue #437)
+# to fix the class order of grids that are already stored:
+# for (x in setdiff(grid_list$name, nms)) {
+#   e <- new.env(); load(file.path("data", paste0(x, ".rda")), e)
+#   save_grid(x, data.frame(e[[x]]))
+# }
 
 ## make sure grids are good
 ##---------------------------------------------------------
 
-# load_all()
+# reload so that the newly saved grids are available
+pkgload::load_all()
 nms <- grid_list$name # to re-read all grids
 for (nm in nms)
   check_grid(get(nm, "package:geofacet"))
@@ -60,7 +70,7 @@ for (ii in seq_len(nrow(grid_list))) {
   doc_string <- paste0(doc_string, "
 #' @name ", x$name, "
 #' @description
-#' * **", x$name, ":** ", x$desc, ".",
+#' * **", x$name, ":** ", sub("\\.$", "", x$desc), ".",
   ifelse(is.na(x$contrib), "",
     paste0(" Thanks to ", basename(x$contrib), ".")), "
 #' @usage ", x$name, "

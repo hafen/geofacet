@@ -20,11 +20,16 @@ Useful links:
 
 }
 \author{
-\strong{Maintainer}: Ryan Hafen \email{rhafen@gmail.com}
+\strong{Maintainer}: Ryan Hafen \email{rhafen@gmail.com} (\href{https://orcid.org/0000-0002-5516-8367}{ORCID})
+
+Authors:
+\itemize{
+  \item Ryan Hafen \email{rhafen@gmail.com} (\href{https://orcid.org/0000-0002-5516-8367}{ORCID})
+}
 
 Other contributors:
 \itemize{
-  \item Barret Schloerke \email{schloerke@gmail.com} [contributor]
+  \item Barret Schloerke \email{schloerke@gmail.com} (\href{https://orcid.org/0000-0001-9986-114X}{ORCID}) [contributor]
 }
 
 }
