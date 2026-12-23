@@ -18,7 +18,9 @@ facet_geo <- function(facets, ..., grid = "us_state_grid1", label = NULL, move_a
 #' @importFrom ggplot2 ggplot_add
 #' @export
 ggplot_add.facet_geo_spec <- function(object, plot, object_name, ...) {
-  facet_col <- setdiff(unlist(lapply(object$facets, as.character)), c("~", "+"))
+  facet_col <- setdiff(unlist(lapply(object$facets, function(x) {
+    if (rlang::is_quosure(x)) rlang::as_label(x) else as.character(x)
+  })), c("~", "+"))
   if (length(facet_col) > 1) {
     message_nice("Multiple facet columns specified... only using '", facet_col[1], "'")
     facet_col <- facet_col[1]
@@ -70,6 +72,11 @@ ggplot_add.facet_geo_spec <- function(object, plot, object_name, ...) {
     plot$layers[[ii]]$data <- tmp$other_data[[ii]]
   grd <- tmp$grd
 
+  if (!is.null(object$labeller)) {
+    user_labeller <- resolve_geo_labeller(object$labeller)
+    object$labeller <- wrap_geo_labeller(user_labeller, facet_col)
+  }
+
   plot <- plot + do.call(ggplot2::facet_wrap, object)
   attr(plot, "geofacet") <- list(
     grid = grd,
@@ -79,6 +86,34 @@ ggplot_add.facet_geo_spec <- function(object, plot, object_name, ...) {
 
   class(plot) <- c("facet_geo", class(plot))
   return(plot)
+}
+
+resolve_geo_labeller <- function(labeller) {
+  if (is.function(labeller)) {
+    return(labeller)
+  }
+  if (is.character(labeller) && length(labeller) == 1L) {
+    fn <- dynGet(labeller, ifnotfound = NULL, inherits = TRUE)
+    if (is.function(fn)) {
+      return(fn)
+    }
+    fn <- get0(labeller, envir = asNamespace("ggplot2"), mode = "function")
+    if (!is.null(fn)) {
+      return(fn)
+    }
+  }
+  match.fun(labeller)
+}
+
+wrap_geo_labeller <- function(labeller, facet_col) {
+  fun <- function(labels) {
+    names(labels)[names(labels) == "facet_col"] <- facet_col
+    labeller(labels)
+  }
+  if (inherits(labeller, "labeller")) {
+    class(fun) <- class(labeller)
+  }
+  fun
 }
 
 #' Perform post-processing on a facet_geo ggplot object

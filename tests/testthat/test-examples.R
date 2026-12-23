@@ -187,3 +187,46 @@ test_that("examples work", {
 
   nms <- get_grid_names()
 })
+
+test_that("labeller and vars() work with facet_geo", {
+  extract_strip_labels <- function(p) {
+    g <- get_geofacet_grob(p)
+    strips <- g$grobs[grepl("^strip-", g$layout$name)]
+    find_labels <- function(x) {
+      if (inherits(x, "text")) return(x$label)
+      if (inherits(x, "gtable")) return(unlist(lapply(x$grobs, find_labels), use.names = FALSE))
+      if (inherits(x, "gTree")) return(unlist(lapply(x$children, find_labels), use.names = FALSE))
+      if (inherits(x, "gList")) return(unlist(lapply(x, find_labels), use.names = FALSE))
+      character(0)
+    }
+    unlist(lapply(strips, find_labels), use.names = FALSE)
+  }
+
+  sub_ranks <- subset(state_ranks, state %in% c("DC", "MD"))
+
+  # vars() should not emit an rlang quosure deprecation warning,
+  # and labeller(name = label_wrap_gen(20)) should wrap strip labels
+  expect_no_warning({
+    p <- ggplot(sub_ranks, aes(variable, rank, fill = variable)) +
+      geom_col() +
+      coord_flip() +
+      facet_geo(vars(name), labeller = labeller(name = label_wrap_gen(20))) +
+      guides(fill = "none")
+    lbls <- extract_strip_labels(p)
+  })
+  expect_true("District of\nColumbia" %in% lbls)
+  expect_true("Maryland" %in% lbls)
+
+  # Formula facets with column-mapped labeller() and string labeller names
+  p_formula <- ggplot(sub_ranks, aes(variable, rank)) +
+    geom_col() +
+    facet_geo(~ state, labeller = labeller(state = c(DC = "D.C.")))
+  lbls_formula <- extract_strip_labels(p_formula)
+  expect_true("D.C." %in% lbls_formula)
+  expect_false("DC" %in% lbls_formula)
+
+  p_both <- ggplot(sub_ranks, aes(variable, rank)) +
+    geom_col() +
+    facet_geo(vars(name), labeller = "label_both")
+  expect_true("name: District of Columbia" %in% extract_strip_labels(p_both))
+})
